@@ -1,0 +1,28 @@
+cd termux-flood
+git add .
+git commit -m "initial: termux http flood"
+git branch -M main
+git remote add origin https://github.com/<your-user>/termux-flood.git
+git push -u origin main
+
+# targets.example.txt
+# One URL per line. Lines starting with # are ignored.
+# http://example.org
+# https://target-two.example.net
+# https://target-three.example.net:8443/path
+
+# requirements.txt
+# No mandatory dependencies. Standard library only.
+# Optional (SOCKS5 proxy support only):
+# PySocks>=1.7.1
+
+# .gitignore
+__pycache__/
+*.pyc
+*.log
+cookies.json
+*.session
+.env
+venv/
+.idea/
+.vscode/
